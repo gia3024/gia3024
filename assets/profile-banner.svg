@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="72" y1="24" x2="1120" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#111A31"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="332" y1="112" x2="820" y2="208" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 200 -360 0 950 36)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C3AED" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#94A3B8" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#glow)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
+  <path d="M0 266C174 223 280 302 454 259S764 198 914 242s193 44 286-3" stroke="url(#accent)" stroke-opacity=".3" stroke-width="2"/>
+  <circle cx="1000" cy="88" r="3" fill="#67E8F9"/>
+  <circle cx="1032" cy="88" r="3" fill="#A78BFA"/>
+  <circle cx="1064" cy="88" r="3" fill="#67E8F9" fill-opacity=".45"/>
+  <text x="80" y="137" fill="#A5B4FC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="3">HELLO, I'M HEERA</text>
+  <text x="76" y="202" fill="#F8FAFC" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="48" font-weight="700">Wahengbam Heramani Singh</text>
+  <text x="80" y="242" fill="#CBD5E1" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="18">Curious by nature. Building useful things with code.</text>
+  <rect x="80" y="271" width="78" height="3" rx="1.5" fill="url(#accent)"/>
+</svg>
